@@ -1,14 +1,225 @@
+
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Выбор даты и времени</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BARBERSHOP — Выбор даты и времени</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
     <div class="page">
-      <!-- Перенесите вашу верстку. Удалите статичные данные. Подключите скрипт -->
+
+        <!-- header -->
+        <header class="header">
+
+            <div class="logo">
+                <span class="logo-icon">✂</span>
+                <span class="logo-text">BARBERSHOP</span>
+            </div>
+
+            <nav class="nav-links">
+                <div class="nav-item">
+                    <a href="#">Услуги</a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="#">Мастера</a>
+                </div>
+
+                <div class="nav-item active">
+                    <a href="#">Календарь</a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="#">Контакты</a>
+                </div>
+            </nav>
+
+            <a href="#" class="booking-button">Записаться</a>
+
+        </header>
+
+
+        <!-- main -->
+        <main class="main-booking">
+
+            <section class="booking-content">
+
+                <!-- page heading -->
+                <div class="page-heading">
+                    <h1 class="page-title">Запись на сеанс</h1>
+                    <p class="page-description">
+                        Выберите дату и свободное время
+                    </p>
+                </div>
+
+
+                <!-- booking steps -->
+                <div class="step-indicator">
+
+                    <div class="step completed">
+                        <div class="step-circle">
+                            <span>1</span>
+                        </div>
+                        <span class="step-label">Выбор услуги</span>
+                        <div class="step-line"></div>
+                    </div>
+
+                    <div class="step active">
+                        <div class="step-circle">
+                            <span>2</span>
+                        </div>
+                        <span class="step-label">Дата и время</span>
+                        <div class="step-line"></div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-circle empty">
+                            <span>3</span>
+                        </div>
+                        <span class="step-label light">Подтверждение</span>
+                    </div>
+
+                </div>
+
+
+                <!-- calendar and time -->
+                <div class="booking-container">
+
+                    <!-- calendar -->
+                    <section class="calendar-section">
+
+                        <div class="calendar-title">
+                            <h2>Выберите дату</h2>
+                        </div>
+
+                        <div class="calendar">
+
+                            <div class="calendar-header">
+
+                                <button class="month-arrow" data-shift="-1"
+                                    aria-label="Предыдущий месяц">
+                                    &lsaquo;
+                                </button>
+
+                                <h3 class="month-name" id="monthName"></h3>
+
+                                <button class="month-arrow" data-shift="1"
+                                    aria-label="Следующий месяц">
+                                    &rsaquo;
+                                </button>
+
+                            </div>
+
+
+                            <!-- calendar grid -->
+                            <div class="calendar-grid" id="calendarGrid">
+
+                                <!-- JavaScript добавит дни календаря -->
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- available time -->
+                    <section class="time-section">
+
+                        <div class="time-heading">
+                            <h2>Доступное время</h2>
+                        </div>
+
+                        <div class="time-slots" id="timeSlots">
+
+                            <!-- JavaScript добавит временные слоты -->
+
+                        </div>
+
+
+                        <!-- time legend -->
+                        <div class="time-legend">
+
+                            <div class="legend-item">
+                                <span class="legend-mark free"></span>
+                                <span>Свободно</span>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-mark occupied"></span>
+                                <span>Занято</span>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-mark chosen"></span>
+                                <span>Выбрано</span>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- selected booking information -->
+                <div class="booking-summary">
+
+                    <div class="summary-info">
+
+                        <span class="summary-label">
+                            Выбранная дата и время
+                        </span>
+
+                        <span class="summary-value" id="selectedInfo">
+                            Выберите время записи
+                        </span>
+
+                    </div>
+
+                    <a href="#" class="next-button" id="nextButton">
+                        <span>Далее</span>
+                        <span class="button-arrow">&rarr;</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- footer -->
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <span class="footer-icon">✂</span>
+                    <span class="footer-name">BARBERSHOP</span>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="#">Telegram</a>
+                    <a href="#">VK</a>
+                    <a href="#">Instagram</a>
+                </div>
+
+                <span class="footer-copy">
+                    © 2025 Barbershop
+                </span>
+
+            </div>
+
+        </footer>
+
     </div>
-  </body>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
 </html>
