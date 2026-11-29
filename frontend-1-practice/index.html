@@ -1,26 +1,281 @@
+
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Выбор даты и времени</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <!--
-      ЗАДАНИЕ
-      ========
-      Сверстать страницу выбора даты и времени по своему макету.
-
-      Пока это только вёрстка. Никакого JavaScript — ни кликов,
-      ни переходов, ни выбора дня. Всё статично.
-
-      Стили пишите в styles.css. Разметку — здесь.
-    -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BARBERSHOP — Выбор даты и времени</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
     <div class="page">
-      <!-- Начните отсюда. Разметьте шапку, основную область
-           с календарём и слотами, подвал. -->
+
+        <!-- header -->
+        <header class="header">
+
+            <div class="logo">
+                <span class="logo-icon">✂</span>
+                <span class="logo-text">BARBERSHOP</span>
+            </div>
+
+            <nav class="nav-links">
+                <div class="nav-item">
+                    <a href="#">Услуги</a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="#">Мастера</a>
+                </div>
+
+                <div class="nav-item active">
+                    <a href="#">Календарь</a>
+                </div>
+
+                <div class="nav-item">
+                    <a href="#">Контакты</a>
+                </div>
+            </nav>
+
+            <a href="#" class="booking-button">Записаться</a>
+
+        </header>
+
+
+        <!-- main -->
+        <main class="main-booking">
+
+            <section class="booking-content">
+
+                <!-- page title -->
+                <div class="page-heading">
+                    <h1 class="page-title">Запись на сеанс</h1>
+                    <p class="page-description">
+                        Выберите дату и свободное время
+                    </p>
+                </div>
+
+
+                <!-- booking step indicator -->
+                <div class="step-indicator">
+
+                    <div class="step completed">
+                        <div class="step-circle">
+                            <span>1</span>
+                        </div>
+                        <span class="step-label">Выбор услуги</span>
+                        <div class="step-line"></div>
+                    </div>
+
+                    <div class="step active">
+                        <div class="step-circle">
+                            <span>2</span>
+                        </div>
+                        <span class="step-label">Дата и время</span>
+                        <div class="step-line"></div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-circle empty">
+                            <span>3</span>
+                        </div>
+                        <span class="step-label light">Подтверждение</span>
+                    </div>
+
+                </div>
+
+
+                <!-- calendar and time -->
+                <div class="booking-container">
+
+                    <!-- calendar -->
+                    <section class="calendar-section">
+
+                        <div class="calendar-title">
+                            <h2>Выберите дату</h2>
+                        </div>
+
+                        <div class="calendar">
+
+                            <div class="calendar-header">
+
+                                <button class="month-arrow">
+                                    &lsaquo;
+                                </button>
+
+                                <h3 class="month-name">Ноябрь 2025</h3>
+
+                                <button class="month-arrow">
+                                    &rsaquo;
+                                </button>
+
+                            </div>
+
+
+                            <div class="calendar-grid">
+
+                                <!-- weekdays -->
+                                <span class="weekday">Пн</span>
+                                <span class="weekday">Вт</span>
+                                <span class="weekday">Ср</span>
+                                <span class="weekday">Чт</span>
+                                <span class="weekday">Пт</span>
+                                <span class="weekday">Сб</span>
+                                <span class="weekday">Вс</span>
+
+                                <!-- previous month -->
+                                <span class="calendar-day muted">27</span>
+                                <span class="calendar-day muted">28</span>
+                                <span class="calendar-day muted">29</span>
+                                <span class="calendar-day muted">30</span>
+                                <span class="calendar-day muted">31</span>
+                                <span class="calendar-day">1</span>
+                                <span class="calendar-day">2</span>
+
+                                <!-- november -->
+                                <span class="calendar-day">3</span>
+                                <span class="calendar-day">4</span>
+                                <span class="calendar-day">5</span>
+                                <span class="calendar-day selected">6</span>
+                                <span class="calendar-day">7</span>
+                                <span class="calendar-day">8</span>
+                                <span class="calendar-day">9</span>
+
+                                <span class="calendar-day">10</span>
+                                <span class="calendar-day">11</span>
+                                <span class="calendar-day">12</span>
+                                <span class="calendar-day">13</span>
+                                <span class="calendar-day">14</span>
+                                <span class="calendar-day">15</span>
+                                <span class="calendar-day">16</span>
+
+                                <span class="calendar-day">17</span>
+                                <span class="calendar-day">18</span>
+                                <span class="calendar-day">19</span>
+                                <span class="calendar-day">20</span>
+                                <span class="calendar-day">21</span>
+                                <span class="calendar-day">22</span>
+                                <span class="calendar-day">23</span>
+
+                                <span class="calendar-day">24</span>
+                                <span class="calendar-day">25</span>
+                                <span class="calendar-day">26</span>
+                                <span class="calendar-day">27</span>
+                                <span class="calendar-day">28</span>
+                                <span class="calendar-day">29</span>
+                                <span class="calendar-day">30</span>
+
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- available time -->
+                    <section class="time-section">
+
+                        <div class="time-heading">
+                            <h2>Доступное время</h2>
+                        </div>
+
+                        <div class="time-slots">
+
+                            <button class="time-slot">10:00</button>
+                            <button class="time-slot">11:00</button>
+
+                            <button class="time-slot">12:00</button>
+                            <button class="time-slot">12:30</button>
+
+                            <button class="time-slot busy" disabled>13:00</button>
+                            <button class="time-slot selected">14:00</button>
+
+                            <button class="time-slot">15:00</button>
+                            <button class="time-slot busy" disabled>15:30</button>
+
+                            <button class="time-slot">16:00</button>
+                            <button class="time-slot">17:00</button>
+
+                        </div>
+
+
+                        <!-- time legend -->
+                        <div class="time-legend">
+
+                            <div class="legend-item">
+                                <span class="legend-mark free"></span>
+                                <span>Свободно</span>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-mark occupied"></span>
+                                <span>Занято</span>
+                            </div>
+
+                            <div class="legend-item">
+                                <span class="legend-mark chosen"></span>
+                                <span>Выбрано</span>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- selected booking information -->
+                <div class="booking-summary">
+
+                    <div class="summary-info">
+
+                        <span class="summary-label">
+                            Выбранная дата и время
+                        </span>
+
+                        <span class="summary-value">
+                            6 ноября 2025, 14:00
+                        </span>
+
+                    </div>
+
+                    <a href="#" class="next-button">
+                        <span>Далее</span>
+                        <span class="button-arrow">&rarr;</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- footer -->
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <span class="footer-icon">✂</span>
+                    <span class="footer-name">BARBERSHOP</span>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="#">Telegram</a>
+                    <a href="#">VK</a>
+                    <a href="#">Instagram</a>
+                </div>
+
+                <span class="footer-copy">
+                    © 2025 Barbershop
+                </span>
+
+            </div>
+
+        </footer>
+
     </div>
-  </body>
+
+</body>
 </html>
